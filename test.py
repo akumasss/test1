@@ -1,0 +1,1 @@
+print('dinarochka samaya luchshaya')
